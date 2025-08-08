@@ -1,2 +1,2 @@
 # Estudos
-Repositório voltado para publicação de projetos de estudo
+Repositório voltado para publicação de projetos de estudo.
